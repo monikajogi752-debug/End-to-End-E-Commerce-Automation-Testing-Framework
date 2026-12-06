@@ -1,0 +1,6 @@
+{
+  "name": "ShopPulse QA — E-Commerce Automation Framework",
+  "description": "Production-grade Java, Selenium WebDriver, TestNG, Maven, POM, Apache POI, Extent Reports, Log4j2, and Jenkins end-to-end e-commerce test automation framework and portfolio workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
